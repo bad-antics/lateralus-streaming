@@ -1,0 +1,15 @@
+// lateralus-streaming/main.ltl
+//
+// Twitch / VoD stream-of-consciousness Lateralus sessions.
+//
+// This is an early skeleton — contribution is welcome! See the
+// README for build instructions.
+
+import std::io
+import std::fmt
+
+pub fn main(args: [str]) -> Int {
+    io::println("lateralus-streaming v0.1.0")
+    io::println("Twitch / VoD stream-of-consciousness Lateralus sessions.")
+    0
+}
